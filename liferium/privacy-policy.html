@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー | Liferium</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #1c1f24;
+      --muted: #5a6270;
+      --border: #e3e6eb;
+      --accent: #2457a6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --surface: #1a1d22;
+        --text: #eceff4;
+        --muted: #a2aab8;
+        --border: #2c313a;
+        --accent: #7aa7f7;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      margin: 0 0 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 28px;
+      line-height: 1.35;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    section {
+      margin-bottom: 32px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      padding-bottom: 6px;
+      font-size: 20px;
+      line-height: 1.4;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 1.4em;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .box {
+      padding: 16px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Liferium</p>
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">施行日：[要記入] / 最終更新日：[要記入]</p>
+    </header>
+
+    <section>
+      <p>本プライバシーポリシーは、iPhone向けアプリ「Liferium」（以下「本アプリ」）における利用者情報の取り扱い方針を定めるものです。本アプリは、利用者の記録を端末内に保存する設計を採用しており、開発者が運営するサーバーへのデータ送信や、広告・分析目的でのデータ収集を行いません。</p>
+    </section>
+
+    <section>
+      <h2>1. データの保存先と開発者サーバーへの非送信</h2>
+      <ul>
+        <li>本アプリで記録した内容（dotの本文・日時・場所、添付した写真・動画・音声・書類、ProjectおよびAreaの情報、Reviewのメモ、表示設定など）は、すべて利用者のiPhone内（端末内のSQLiteデータベースおよびアプリ専用領域）にのみ保存されます。</li>
+        <li>本アプリにアカウント登録やログイン機能はありません。</li>
+        <li>本アプリは、利用者の記録、写真原本、健康情報などを開発者のサーバーや独自の第三者サーバーへ送信しません。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 広告・分析・トラッキングについて</h2>
+      <p>本アプリには広告配信SDK、アクセス解析SDK、クラッシュ計測SDKなどの第三者トラッキングツールを組み込んでいません。利用者の行動履歴を追跡（トラッキング）したり、利用者の情報を第三者へ販売・提供したりすることはありません。</p>
+    </section>
+
+    <section>
+      <h2>3. 端末の各機能・情報へのアクセスと利用目的</h2>
+      <p>本アプリは、利用者が各機能を利用し、iOSのアクセス許可を与えた場合に限り、以下の情報へアクセスします。すべての権限は任意であり、許可しない場合でも基本的な記録機能を利用できます。</p>
+
+      <div class="box">
+        <h3>ヘルスケア（HealthKit）</h3>
+        <ul>
+          <li><strong>アクセスする情報：</strong>歩数および睡眠データ（読み取り専用）</li>
+          <li><strong>利用目的：</strong>その日の歩数と睡眠をTimeline画面に表示するためのみに読み取ります。</li>
+          <li><strong>取り扱い：</strong>読み取った歩数・睡眠データは画面表示にのみ使用し、本アプリのデータベース（SQLite）、外部サーバー、iCloudへ保存または送信しません。また、ヘルスケアへの書き込み、広告・マーケティング・利用ベースのデータマイニングへの利用、データブローカーその他の第三者への提供は一切行いません。</li>
+        </ul>
+      </div>
+
+      <h3>カレンダー</h3>
+      <p>今日から表示対象の未来まで、利用者が選択したカレンダーの予定をTimelineやカレンダー画面に表示するために読み取ります（読み取り専用）。予定を本アプリへ自動保存することはなく、利用者が「この予定をdotにする」を選んだときだけ内容をdotの下書きへ引き継ぎます。カレンダーへの書き込みや変更は行いません。</p>
+
+      <h3>写真ライブラリ</h3>
+      <p>撮影日から写真・動画を探してdotへ追加するため、およびTimelineにその日の写真枚数を表示するためにアクセスします。本アプリ内に保存されるのは、利用者がdotへの添付や表紙として明示的に選んだメディアのみです。写真ライブラリへの追加・変更・削除は行いません。</p>
+
+      <h3>位置情報（アプリ使用中のみ）</h3>
+      <p>利用者が「現在地を使う」等を選んだときだけ現在地を取得し、dotへ場所を追加したり、地図を現在地へ移動したりするために利用します。バックグラウンドでの継続的な位置情報取得は行いません。dotへ位置が保存されるのは、利用者が追加操作を行った場合のみです。</p>
+
+      <h3>カメラ</h3>
+      <p>写真や動画の撮影、および書類のスキャンを行い、dotの添付として端末内に保存するために利用します。</p>
+
+      <h3>マイク</h3>
+      <p>音声を録音し、dotの添付として端末内に保存するために利用します。</p>
+
+      <h3>メディアとApple Music</h3>
+      <p>再生中の曲情報（曲名・アーティスト・アルバム）を取得し、利用者が操作したときにdotへ追加するために利用します。</p>
+    </section>
+
+    <section>
+      <h2>4. Apple標準サービス等の利用に伴う通信について</h2>
+      <p>本アプリは記録の保存を端末内で完結させ、開発者や独自の第三者へのデータ送信を行いませんが、以下の機能を利用する際にはAppleの標準サービスや外部先との通信が発生する場合があります。Appleの標準サービスを通じて処理される情報の取り扱いは、Appleのプライバシーポリシーに従います。</p>
+      <ul>
+        <li><strong>地図検索・住所変換（Apple Maps / MKLocalSearch / CLGeocoder）：</strong>場所を検索する際の検索語や、現在地から地名・住所を取得する際の位置座標が、Appleの地図サービスへ送信されます。</li>
+        <li><strong>iCloud写真：</strong>写真ライブラリから選んだ写真・動画の原本が端末内に保存されていない場合、iOSの標準機能を通じてiCloud写真から読み込むための通信が発生する場合があります。</li>
+        <li><strong>外部リンクの閲覧・プレビュー取得：</strong>カレンダー予定やライブラリーに保存されたURLを利用者の操作で開く場合、または保存済みリンクのプレビュー再取得を行う場合、対象のWebサイトへ通信が発生します。</li>
+      </ul>
+      <p>また、端末内に保存された本アプリの記録および添付ファイルは、利用者がiPhoneで有効にしているiOS標準のバックアップ（iCloudバックアップやコンピュータへのバックアップ）の対象となる場合があります。なお、ヘルスケア（HealthKit）から読み取った歩数・睡眠データは本アプリのデータベースに保存されないため、本アプリの記録としてバックアップされることはありません。</p>
+    </section>
+
+    <section>
+      <h2>5. データの削除および権限の変更方法</h2>
+      <ul>
+        <li><strong>個別データの削除：</strong>記録したdot、添付ファイル、Project、Areaなどはアプリ内から削除できます。ライブラリーでゴミ箱へ移した資料は、30日間経過すると復元できなくなります。</li>
+        <li><strong>全データの削除：</strong>iPhoneから本アプリを削除（アンインストール）すると、本アプリが端末内に保存しているすべてのデータも削除されます。</li>
+        <li><strong>権限の変更・停止：</strong>アプリ内の「設定」&gt;「iPhoneから自動取得」、およびiPhoneの「設定」アプリまたは「ヘルスケア」アプリから、いつでも各権限の許可・取り消しを変更できます。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. プライバシーポリシーの改定</h2>
+      <p>本プライバシーポリシーは、法令の改正や本アプリの機能変更に応じて改定することがあります。重要な変更を行う場合は本ページにてお知らせします。改定後のポリシーは、本ページに掲載した時点（または本ページに明記した施行日）から効力を生じます。</p>
+    </section>
+
+    <section>
+      <h2>7. お問い合わせ</h2>
+      <p>本プライバシーポリシーおよび本アプリの情報の取り扱いに関するお問い合わせについては、<a href="./support.html">サポートページ</a>をご参照ください。</p>
+    </section>
+
+    <footer>
+      <p><a href="./support.html">Liferium サポートページ</a></p>
+      <p>&copy; 2026 Liferium</p>
+    </footer>
+  </main>
+</body>
+</html>
